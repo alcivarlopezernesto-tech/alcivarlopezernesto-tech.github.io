@@ -8,7 +8,7 @@ descripcion_en: "Full curriculum vitae of Ernesto Alcívar López: teaching care
 ---
 Currículum completo. Trayectoria docente, formación académica, obra, certificaciones y reconocimientos.
 
-**Contacto:** alcivarlopezernesto@gmail.com | 096 054 1969 | Quito, Ecuador
+**Contacto:** alcivarlopezernesto@gmail.com | 096 193 5005 | Quito, Ecuador
 
 **Descarga:** [currículum en PDF](/estatico/pdf/cv_ernesto_alcivar.pdf)
 
@@ -132,7 +132,7 @@ Músico profesional, compositor, arreglista y docente con amplia trayectoria en 
 
 Full curriculum vitae. Teaching career, academic training, works, certifications and distinctions.
 
-**Contact:** alcivarlopezernesto@gmail.com | 096 054 1969 | Quito, Ecuador
+**Contact:** alcivarlopezernesto@gmail.com | 096 193 5005 | Quito, Ecuador
 
 **Download:** [CV as PDF](/estatico/pdf/cv_ernesto_alcivar.pdf)
 

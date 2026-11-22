@@ -9,7 +9,7 @@ Para consultas sobre arreglos, orquestación, levantamiento digital de partitura
 
 **Correo:** [alcivarlopezernesto@gmail.com](mailto:alcivarlopezernesto@gmail.com)
 
-**Teléfono:** 096 054 1969
+**Teléfono:** 096 193 5005
 
 **Ciudad:** Quito, Ecuador
 
@@ -21,7 +21,7 @@ For enquiries about arranging, orchestration, digital transcription of scores, p
 
 **Email:** [alcivarlopezernesto@gmail.com](mailto:alcivarlopezernesto@gmail.com)
 
-**Phone:** +593 96 054 1969
+**Phone:** +593 96 193 5005
 
 **City:** Quito, Ecuador
 
