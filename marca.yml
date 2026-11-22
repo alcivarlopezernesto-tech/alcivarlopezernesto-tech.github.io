@@ -57,6 +57,9 @@ redes:
   - nombre: "TikTok"
     icono: "tiktok"
     url: ""          # pendiente: cuenta y auditoría de la API
+  - nombre: "X"
+    icono: "x"
+    url: ""          # pendiente: cuenta de X
   - nombre: "LinkedIn"
     icono: "linkedin"
     url: ""          # pendiente: página de empresa y token
