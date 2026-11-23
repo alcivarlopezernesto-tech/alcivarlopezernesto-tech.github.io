@@ -16,15 +16,18 @@ Currículum completo. Trayectoria docente, formación académica, obra, certific
 Músico profesional, compositor, arreglista y docente con amplia trayectoria en la educación musical, el levantamiento digital de partituras, la gestión cultural y la dirección de ensambles. Cuenta con formación superior tecnológica y universitaria, incluido el título de Tecnólogo/a Superior Universitario en Docencia e Innovación Educativa (2025), complementada con certificaciones en competencias laborales, prevención de riesgos, administración y herramientas tecnológicas aplicadas al entorno de trabajo.
 
 ## Educación y títulos académicos
+- **MAGÍSTER TECNOLÓGICO EN HERRAMIENTAS DIGITALES PARA EL ANÁLISIS DE DATOS E INTELIGENCIA ARTIFICIAL**
+    - **Nivel:** Cuarto nivel (posgrado)
+    - **Institución:** Instituto Superior Tecnológico Rumiñahui (Escuela de Posgrados)
+    - **Título registrado:** Registro SNIESE **2198-2026-3509841**, inscrito el 11 de noviembre de 2026
+    - **Defensa de titulación:** 28 de octubre de 2026 | **Promedio general:** **9,32/10**
+    - **Área:** Tecnologías de la Información y la Comunicación (TIC)
+    - **Detalle:** Análisis de datos e inteligencia artificial aplicados a la docencia musical. Trabajo de titulación: «Generación asistida de fragmentos de ocho compases de contrapunto barroco para piano mediante LSTM con verificación de reglas contrapuntísticas», dirigido por el Ing. Juan Carlos Minango Negrete, PhD.
+
 - **Tecnólogo/a Superior Universitario en Docencia e Innovación Educativa**
     - **Institución:** Instituto Superior Tecnológico Rumiñahui
     - **Fecha:** 20 de octubre de 2025 | *Registro SNIESE:* 2198-2025-3229872 (6 de noviembre de 2025)
     - **Detalle:** Título de tercer nivel tecnológico superior universitario, orientado a la docencia y a la innovación educativa.
-
-- **Maestría Tecnológica en Herramientas Digitales para el Análisis de Datos e Inteligencia Artificial**
-    - **Institución:** Instituto Superior Tecnológico Rumiñahui (Escuela de Posgrados)
-    - **Título registrado:** Registro SNIESE **2198-2026-3509841** (11 de noviembre de 2026). Promedio general: **9,32/10**. Defensa de titulación: 28 de octubre de 2026.
-    - **Detalle:** Análisis de datos e inteligencia artificial aplicados a la docencia musical. Trabajo de titulación: «Generación asistida de fragmentos de ocho compases de contrapunto barroco para piano mediante LSTM con verificación de reglas contrapuntísticas», dirigido por el Ing. Juan Carlos Minango Negrete, PhD.
 
 - **Título de Compositor (Equivalente a Tecnología Superior)**
     - **Institución:** Conservatorio Superior Nacional de Música
@@ -140,15 +143,18 @@ Full curriculum vitae. Teaching career, academic training, works, certifications
 Professional musician, composer, arranger and teacher with extensive experience in music education, digital score transcription, cultural management and ensemble conducting. Holds higher technological and university education, including the degree of Higher University Technologist in Teaching and Educational Innovation (2025), complemented by certifications in labour competencies, risk prevention, administration and technological tools applied to the work environment.
 
 ## Education and academic degrees
+- **MASTER'S DEGREE IN DIGITAL TOOLS FOR DATA ANALYSIS AND ARTIFICIAL INTELLIGENCE**
+    - **Level:** Fourth level (postgraduate)
+    - **Institution:** Instituto Superior Tecnológico Rumiñahui (Graduate School)
+    - **Registered degree:** SNIESE registration **2198-2026-3509841**, entered on 11 November 2026
+    - **Thesis defence:** 28 October 2026 | **Overall average:** 9.32/10
+    - **Field:** Information and Communication Technologies (ICT)
+    - **Detail:** Data analysis and artificial intelligence applied to music teaching. Thesis: "Assisted generation of eight-bar Baroque counterpoint fragments for piano using LSTM with contrapuntal rule verification", supervised by Ing. Juan Carlos Minango Negrete, PhD.
+
 - **Higher University Technologist in Teaching and Educational Innovation**
-- **Institution:** Instituto Tecnológico Universitario Rumiñahui
+    - **Institution:** Instituto Superior Tecnológico Rumiñahui
     - **Date:** 20 October 2025 (Rumiñahui)
     - **Detail:** Third-level higher university technological degree, focused on teaching and educational innovation.
-
-- **Master's Degree in Digital Tools for Data Analysis and Artificial Intelligence (fourth level)**
-    - **Institution:** Instituto Superior Tecnológico Rumiñahui (Graduate School)
-    - **Registered degree:** SNIESE registration **2198-2026-3509841** (11 November 2026). Overall average: 9.32/10. Thesis defence held on 28 October 2026.
-    - **Detail:** Data analysis and artificial intelligence applied to music teaching. Thesis: "Assisted generation of eight-bar Baroque counterpoint fragments for piano using LSTM with contrapuntal rule verification", supervised by Ing. Juan Carlos Minango Negrete, PhD.
 
 - **Composer (equivalent to Higher Technology)**
     - **Institution:** Conservatorio Superior Nacional de Música
