@@ -22,7 +22,7 @@ Músico profesional, compositor, arreglista y docente con amplia trayectoria en 
     - **Título registrado:** Registro SNIESE **2198-2026-3509841**, inscrito el 11 de noviembre de 2026
     - **Defensa de titulación:** 28 de octubre de 2026 | **Promedio general:** **9,32/10**
     - **Área:** Tecnologías de la Información y la Comunicación (TIC)
-    - **Detalle:** Análisis de datos e inteligencia artificial aplicados a la docencia musical. Trabajo de titulación: «Generación asistida de fragmentos de ocho compases de contrapunto barroco para piano mediante LSTM con verificación de reglas contrapuntísticas», dirigido por el Ing. Juan Carlos Minango Negrete, PhD.
+    - **Detalle:** Análisis de datos e inteligencia artificial aplicados a la docencia musical. Trabajo de titulación: "Generación asistida de fragmentos de ocho compases de contrapunto barroco para piano mediante LSTM con verificación de reglas contrapuntísticas", dirigido por el Ing. Juan Carlos Minango Negrete, PhD.
 
 - **Tecnólogo/a Superior Universitario en Docencia e Innovación Educativa**
     - **Institución:** Instituto Superior Tecnológico Rumiñahui
