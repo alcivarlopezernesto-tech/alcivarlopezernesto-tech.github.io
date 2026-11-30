@@ -1,7 +1,7 @@
 ---
 ---
 
-# Componer, interpretar, dirigir, enseñar e *investigar*.
+<p class="lema-portada">Componer, interpretar, dirigir, enseñar e <em>investigar</em>.</p>
 
 <div class="entrada-bloque">
 Cadenza Inc. reúne el trabajo de <strong>Ernesto Alcívar López</strong>: cinco oficios que se alimentan entre sí y que en la práctica rara vez se separan.
@@ -32,7 +32,7 @@ Cadenza Inc. reúne el trabajo de <strong>Ernesto Alcívar López</strong>: cinc
 
 <!--:en-->
 
-# Composing, performing, conducting, teaching and *researching*.
+<p class="lema-portada">Composing, performing, conducting, teaching and <em>researching</em>.</p>
 
 <div class="entrada-bloque">
 Cadenza Inc. gathers the work of <strong>Ernesto Alcívar López</strong>: five trades that feed one another and that in practice are rarely kept apart.

@@ -13,6 +13,9 @@
 <meta property="og:image" content="$url_base/estatico/img/logo.jpg">
 <meta property="og:url" content="$url_base$ruta">
 <link rel="canonical" href="$url_base$ruta">
+<link rel="alternate" hreflang="es" href="$url_base$ruta">
+<link rel="alternate" hreflang="en" href="$url_base$ruta?lang=en">
+<link rel="alternate" hreflang="x-default" href="$url_base$ruta">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="/estatico/img/logo.jpg" type="image/png">
 <script>
@@ -68,6 +71,9 @@
   },
   "address": {"@type": "PostalAddress", "addressLocality": "Quito", "addressCountry": "EC"}
 }
+</script>
+<script type="application/ld+json">
+$persona_json
 </script>
 </head>
 <body class="$clase">

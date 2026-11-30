@@ -17,6 +17,7 @@ No requiere dependencias externas salvo PyYAML y Markdown.
 from __future__ import annotations
 
 import html
+import json
 import re
 import hashlib
 import shutil
@@ -36,6 +37,19 @@ MARCA = yaml.safe_load((ROOT / "marca.yml").read_text(encoding="utf-8"))
 NAV = MARCA["navegacion"]
 SITIO = MARCA["sitio"]
 UI = MARCA["interfaz"]
+
+# Nombre del autor. Va en el título de cada página y en los datos estructurados:
+# es lo que permite que una búsqueda por nombre encuentre el sitio.
+AUTOR = "Ernesto Alcívar López"
+
+# Páginas que ya declaran el nombre a propósito (la portada) no lo repiten.
+def con_autor(titulo: str) -> str:
+    if AUTOR in titulo:
+        return titulo
+    # «Obra — Cadenza Inc.» → «Obra — Ernesto Alcívar López»: el nombre del autor
+    # sustituye al de la casa en el título, para no encadenar dos guiones.
+    limpio = titulo.replace(f" — {SITIO['nombre']}", "").strip()
+    return f"{limpio} — {AUTOR}"
 
 # Dominio propio del sitio. Mientras no esté registrado o no apunte a GitHub
 # Pages, se deja vacío y el sitio se publica en la dirección de GitHub Pages;
@@ -157,6 +171,8 @@ def pagina(destino: Path, titulo: str, cuerpo: str, activo: str = "",
            titulo_en: str | None = None, descripcion_en: str | None = None) -> None:
     plantilla = Template((PLANTILLAS / "base.html").read_text(encoding="utf-8"))
     destino.parent.mkdir(parents=True, exist_ok=True)
+    titulo = con_autor(titulo)
+    titulo_en = con_autor(titulo_en or titulo)
     desc_es = html.escape(descripcion or SITIO["descripcion"])
     desc_en = html.escape(descripcion_en or descripcion or SITIO["descripcion"])
     destino.write_text(
@@ -164,6 +180,7 @@ def pagina(destino: Path, titulo: str, cuerpo: str, activo: str = "",
             titulo=html.escape(titulo),
             titulo_en=html.escape(titulo_en or titulo),
             titulo_sitio=SITIO["nombre"],
+            persona_json=persona_json(),
             descripcion=desc_es,
             descripcion_en=desc_en,
             cuerpo=cuerpo,
@@ -183,6 +200,25 @@ def pagina(destino: Path, titulo: str, cuerpo: str, activo: str = "",
         ),
         encoding="utf-8",
     )
+
+
+def persona_json() -> str:
+    """Entidad Person con enlaces a los perfiles: une el nombre con el sitio y con las redes."""
+    redes = [r["url"] for r in MARCA.get("redes", []) if str(r.get("url") or "").strip()]
+    datos = {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": AUTOR,
+        "jobTitle": "Compositor, arreglista y docente",
+        "description": SITIO["descripcion"],
+        "url": URL_BASE + "/",
+        "image": URL_BASE + "/estatico/img/logo.jpg",
+        "email": SITIO["correo"],
+        "address": {"@type": "PostalAddress", "addressLocality": "Quito", "addressCountry": "EC"},
+        "worksFor": {"@type": "Organization", "name": SITIO["nombre"], "url": URL_BASE + "/"},
+        "sameAs": redes,
+    }
+    return json.dumps(datos, ensure_ascii=False, indent=2)
 
 
 def tarjeta(ficha: dict, base: str) -> str:
@@ -532,13 +568,14 @@ def construir() -> None:
     portada = leer_ficha(CONTENIDO / "portada.md")
     destacadas = "".join(tarjeta(f, "obra") for f in obras[:3])
     cuerpo_en = md(portada["_cuerpo_en"]) if portada.get("_cuerpo_en") else md(portada["_cuerpo"])
-    pagina(SALIDA / "index.html", SITIO["nombre"],
+    pagina(SALIDA / "index.html", f"{AUTOR} — compositor, arreglista y docente",
+           f'<h1 class="nombre-portada">{AUTOR}</h1>'
            f'<div class="prosa" data-lang="es">{md(portada["_cuerpo"])}</div>'
            f'<div class="prosa" data-lang="en">{cuerpo_en}</div>'
            f'<section class="destacadas"><h2>{bi(*UI["obra_reciente"])}</h2>'
            f'<div class="rejilla">{destacadas}</div></section>',
            activo="/", clase="portada",
-           titulo_en=SITIO.get("nombre_en") or SITIO["nombre"],
+           titulo_en=f"{AUTOR} — composer, arranger and teacher",
            descripcion_en=SITIO.get("descripcion_en"))
 
     # 404
