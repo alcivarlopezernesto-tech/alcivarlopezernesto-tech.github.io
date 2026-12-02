@@ -11,7 +11,7 @@ comprobados en vivo; lo que sigue necesita tu cuenta o tu tarjeta.
 2. **Encabezado principal con el nombre.** La portada abre con un `h1` que dice
    «Ernesto Alcívar López»; el lema de la casa quedó debajo, como línea de entrada.
 3. **Datos estructurados de persona.** El sitio declara ahora una entidad `Person` con el
-   nombre, el oficio, la ciudad, el correo y los enlaces a YouTube y Telegram. Es lo que
+   nombre, el oficio, la ciudad, el correo y el enlace al canal de YouTube. Es lo que
    permite que Google entienda que el nombre y el sitio son la misma persona.
 4. **Los dos idiomas declarados.** Cada página avisa a los buscadores de que existe versión
    en español, versión en inglés y una dirección por defecto (`hreflang`).
@@ -53,7 +53,6 @@ Un nombre posiciona por lo que otros sitios dicen de él, no por lo que el sitio
 mismo. Cada uno de estos debe apuntar al sitio:
 
 - Descripción del canal de YouTube.
-- Perfil de LinkedIn.
 - Biografía de Instagram, cuando exista la cuenta profesional.
 - ORCID, si lo tienes o lo abres.
 - Firma en los PDF institucionales que ya circulan.

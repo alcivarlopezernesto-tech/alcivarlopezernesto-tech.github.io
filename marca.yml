@@ -45,18 +45,9 @@ redes:
   - nombre: "YouTube"
     icono: "youtube"
     url: "https://www.youtube.com/channel/UCVK-AyvqB9vo3XFfXeYHcDQ"
-  - nombre: "Telegram"
-    icono: "telegram"
-    url: "https://t.me/cadenza_inc"
   - nombre: "Instagram"
     icono: "instagram"
     url: ""          # pendiente: cuenta profesional
   - nombre: "Facebook"
     icono: "facebook"
     url: ""          # pendiente: página y token
-  - nombre: "X"
-    icono: "x"
-    url: ""          # pendiente: cuenta de X
-  - nombre: "LinkedIn"
-    icono: "linkedin"
-    url: ""          # pendiente: página de empresa y token
