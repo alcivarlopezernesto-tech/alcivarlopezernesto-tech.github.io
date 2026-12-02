@@ -4,8 +4,9 @@
 #   publicar.sh              commit de lo que haya + push + verificación
 #   publicar.sh --solo-push  no toca el árbol, solo sube commits pendientes
 #
-# Verifica contra el sitio publicado que el teléfono sea el vigente y que el
-# icono de X esté en el pie; si no, avisa. Registro en ~/.local/state/cadenza_publicar.log.
+# Verifica contra el sitio publicado que el teléfono sea el vigente y que el pie
+# tenga YouTube, Instagram y Facebook, sin Telegram, X ni LinkedIn. Si no, avisa.
+# Registro en ~/.local/state/cadenza_publicar.log.
 set -uo pipefail
 
 REPO="$HOME/MEGA/cadenza_inc/cadenza_site"
@@ -37,19 +38,25 @@ log "push a GitHub OK"
 
 for i in $(seq 1 18); do
     sleep 10
-    HTML=$(curl -s -m 10 "$URL/contacto.html")
+    HTML=$(curl -s -m 10 "$URL/contacto.html?cb=$RANDOM")
     TEL=$(grep -oE "096 [0-9]{3} [0-9]{4}" <<<"$HTML" | head -1)
-    if [[ "$TEL" == "$TEL_ESPERADO" ]]; then
-        log "PUBLICADO: el sitio ya muestra $TEL (intento $i)"
-        if curl -s -m 10 "$URL/" | grep -q 'aria-label="X"'; then
-            log "icono de X presente en el pie"
-        else
-            log "aviso: el icono de X no aparece todavía"
-        fi
+    PIE=$(curl -s -m 10 "$URL/?cb=$RANDOM")
+    if [[ "$TEL" == "$TEL_ESPERADO" ]] && grep -q 'aria-label="YouTube"' <<<"$PIE" \
+        && grep -q 'aria-label="Instagram"' <<<"$PIE" \
+        && grep -q 'aria-label="Facebook"' <<<"$PIE" \
+        && ! grep -qE 'aria-label="(X|Telegram|LinkedIn)"' <<<"$PIE"; then
+        log "PUBLICADO: teléfono y pie vigentes (YouTube, Instagram, Facebook; sin X, Telegram ni LinkedIn) — intento $i"
         exit 0
     fi
-    log "esperando a Pages… intento $i (teléfono en vivo: ${TEL:-sin dato})"
+    MOTIVO=""
+    [[ "$TEL" == "$TEL_ESPERADO" ]] || MOTIVO="teléfono en vivo: ${TEL:-sin dato}"
+    if grep -qE 'aria-label="(X|Telegram|LinkedIn)"' <<<"$PIE"; then
+        MOTIVO="$MOTIVO, pie todavía con redes retiradas"
+    elif ! grep -q 'aria-label="YouTube"' <<<"$PIE"; then
+        MOTIVO="$MOTIVO, pie sin iconos"
+    fi
+    log "esperando a Pages… intento $i (${MOTIVO})"
 done
 
-log "ERROR: el push subió pero Pages no refleja el teléfono nuevo en 3 minutos"
+log "ERROR: el push subió pero Pages no refleja el teléfono y el pie nuevos en 3 minutos"
 exit 3
