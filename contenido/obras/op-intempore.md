@@ -3,13 +3,14 @@ titulo: "Op. Intempore"
 sumilla: "Ciclo de dieciséis piezas concluido y publicado. Cada video incluye en su descripción el enlace de descarga libre de la partitura."
 meta: "Ciclo · concluido"
 anio: 2026
-instrumentacion: "Según cada pieza del ciclo"
+instrumentacion: "Del piano solo al ensamble mixto y la orquesta"
 duracion: "Variable"
 estado: "Concluido"
 tipo: "Ciclo de piezas"
 piezas: "Dieciséis"
 datos:
   - ["Tipo|Type", "tipo"]
+  - ["Instrumentación|Instrumentation", "instrumentacion"]
   - ["Piezas|Pieces", "piezas"]
   - ["Estado|Status", "estado"]
   - ["Partituras|Scores", "partituras"]
@@ -19,7 +20,7 @@ enlaces:
 titulo_en: "Op. Intempore"
 sumilla_en: "A cycle of sixteen pieces, completed and published. Every video carries the free score download link in its description."
 meta_en: "Cycle · completed"
-instrumentacion_en: "As required by each piece in the cycle"
+instrumentacion_en: "From solo piano to mixed ensemble and orchestra"
 duracion_en: "Varies"
 estado_en: "Completed"
 tipo_en: "Piece cycle"
