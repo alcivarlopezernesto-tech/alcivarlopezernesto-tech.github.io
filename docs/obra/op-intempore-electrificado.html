@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es" data-idioma="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-es="Op. Intempore Electrificado — Ernesto Alcívar López" data-en="Op. Intempore Electrificado — Ernesto Alcívar López">Op. Intempore Electrificado — Ernesto Alcívar López</title>
+<meta name="description" content="Ciclo de dieciséis piezas acusmáticas: las dieciséis partituras de Op. Intempore instrumentadas por síntesis en SuperCollider. Obra derivada, distinta del ciclo original." data-es="Ciclo de dieciséis piezas acusmáticas: las dieciséis partituras de Op. Intempore instrumentadas por síntesis en SuperCollider. Obra derivada, distinta del ciclo original." data-en="A cycle of sixteen acousmatic pieces: the sixteen scores of Op. Intempore instrumented through synthesis in SuperCollider. A derived work, distinct from the original cycle.">
+<meta property="og:title" content="Op. Intempore Electrificado — Ernesto Alcívar López" data-es="Op. Intempore Electrificado — Ernesto Alcívar López" data-en="Op. Intempore Electrificado — Ernesto Alcívar López">
+<meta property="og:description" content="Ciclo de dieciséis piezas acusmáticas: las dieciséis partituras de Op. Intempore instrumentadas por síntesis en SuperCollider. Obra derivada, distinta del ciclo original." data-es="Ciclo de dieciséis piezas acusmáticas: las dieciséis partituras de Op. Intempore instrumentadas por síntesis en SuperCollider. Obra derivada, distinta del ciclo original." data-en="A cycle of sixteen acousmatic pieces: the sixteen scores of Op. Intempore instrumented through synthesis in SuperCollider. A derived work, distinct from the original cycle.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_EC">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://alcivarlopezernesto-tech.github.io/estatico/img/logo.jpg">
+<meta property="og:url" content="https://alcivarlopezernesto-tech.github.io/op-intempore-electrificado.html">
+<link rel="canonical" href="https://alcivarlopezernesto-tech.github.io/op-intempore-electrificado.html">
+<link rel="alternate" hreflang="es" href="https://alcivarlopezernesto-tech.github.io/op-intempore-electrificado.html">
+<link rel="alternate" hreflang="en" href="https://alcivarlopezernesto-tech.github.io/op-intempore-electrificado.html?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://alcivarlopezernesto-tech.github.io/op-intempore-electrificado.html">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="/estatico/img/logo.jpg" type="image/png">
+<script>
+(function () {
+  var R = document.documentElement, CLAVE = "cadenza-idioma";
+  function leer() {
+    var p = null;
+    try { p = new URLSearchParams(location.search).get("lang"); } catch (e) {}
+    if (p === "en" || p === "es") { return p; }
+    try {
+      var g = localStorage.getItem(CLAVE);
+      if (g === "en" || g === "es") { return g; }
+    } catch (e) {}
+    var nav = (navigator.language || "es").toLowerCase();
+    return nav.indexOf("en") === 0 ? "en" : "es";
+  }
+  function aplica(idioma) {
+    var l = idioma === "en" ? "en" : "es";
+    R.setAttribute("data-idioma", l);
+    R.setAttribute("lang", l);
+    var t = document.querySelector("title");
+    if (t && t.dataset[l]) { document.title = t.dataset[l]; }
+    var campos = document.querySelectorAll("[data-es][data-en]");
+    for (var i = 0; i < campos.length; i++) {
+      var el = campos[i];
+      if (el.tagName === "TITLE") { continue; }
+      el.setAttribute("content", el.dataset[l]);
+    }
+    var botones = document.querySelectorAll("[data-ir]");
+    for (var j = 0; j < botones.length; j++) {
+      botones[j].setAttribute("aria-current", botones[j].getAttribute("data-ir") === l ? "true" : "false");
+    }
+  }
+  window.cadenzaIdioma = { aplica: aplica, leer: leer };
+  aplica(leer());
+})();
+</script>
+<link rel="stylesheet" href="/estatico/css/estilo.css?v=96b81aa4">
+<script src="/estatico/js/idioma.js?v=7a5b4010" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Cadenza Inc.",
+  "slogan": "The things as they are",
+  "url": "https://alcivarlopezernesto-tech.github.io",
+  "logo": "https://alcivarlopezernesto-tech.github.io/estatico/img/logo.jpg",
+  "email": "alcivarlopezernesto@gmail.com",
+  "founder": {
+    "@type": "Person",
+    "name": "Ernesto Alcívar López",
+    "jobTitle": "Compositor, arreglista y docente"
+  },
+  "address": {"@type": "PostalAddress", "addressLocality": "Quito", "addressCountry": "EC"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ernesto Alcívar López",
+  "jobTitle": "Compositor, arreglista y docente",
+  "description": "Cadenza Inc. — composición, arreglo, pedagogía musical e investigación aplicada. Ernesto Alcívar López, Quito, Ecuador.",
+  "url": "https://alcivarlopezernesto-tech.github.io/",
+  "image": "https://alcivarlopezernesto-tech.github.io/estatico/img/logo.jpg",
+  "email": "alcivarlopezernesto@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Quito",
+    "addressCountry": "EC"
+  },
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Cadenza Inc.",
+    "url": "https://alcivarlopezernesto-tech.github.io/"
+  },
+  "sameAs": [
+    "https://www.youtube.com/channel/UCVK-AyvqB9vo3XFfXeYHcDQ"
+  ]
+}
+</script>
+</head>
+<body class="">
+<a class="salto" href="#contenido"><span data-lang="es">Ir al contenido</span><span data-lang="en">Skip to content</span></a>
+
+<header class="cabecera">
+  <a class="marca" href="/">
+    <img src="/estatico/img/logo.jpg" alt="Cadenza Inc." width="56" height="56">
+    <span class="marca-texto">
+      <strong>Cadenza Inc.</strong>
+      <em>The things as they are</em>
+    </span>
+  </a>
+  <nav class="navegacion" id="nav">
+      <a href="/obra.html" class="activo"><span data-lang="es">Obra</span><span data-lang="en">Work</span></a>
+      <a href="/pedagogia.html"><span data-lang="es">Pedagogía</span><span data-lang="en">Teaching</span></a>
+      <a href="/investigacion.html"><span data-lang="es">Investigación</span><span data-lang="en">Research</span></a>
+      <a href="/estudio.html"><span data-lang="es">Estudio</span><span data-lang="en">Studio</span></a>
+      <a href="/sobre.html"><span data-lang="es">Sobre</span><span data-lang="en">About</span></a>
+      <a href="/cv.html"><span data-lang="es">Currículum</span><span data-lang="en">Resume</span></a>
+      <a href="/contacto.html"><span data-lang="es">Contacto</span><span data-lang="en">Contact</span></a>
+  </nav>
+  <div class="idioma" role="group" aria-label="Idioma / Language">
+    <button type="button" data-ir="es" aria-current="true" lang="es">ES</button>
+    <span class="idioma-sep" aria-hidden="true">/</span>
+    <button type="button" data-ir="en" aria-current="false" lang="en">EN</button>
+  </div>
+</header>
+
+<main id="contenido">
+<article class="ficha">
+  <header class="ficha-cabecera">
+    <p class="migas"><a href="/obra.html"><span data-lang="es">Obra</span><span data-lang="en">Work</span></a> / <span data-lang="es">Op. Intempore Electrificado</span><span data-lang="en">Op. Intempore Electrificado</span></p>
+    <h1><span data-lang="es">Op. Intempore Electrificado</span><span data-lang="en">Op. Intempore Electrificado</span></h1>
+    <p class="sumilla"><span data-lang="es">Ciclo de dieciséis piezas acusmáticas: las dieciséis partituras de Op. Intempore instrumentadas por síntesis en SuperCollider. Obra derivada, distinta del ciclo original.</span><span data-lang="en">A cycle of sixteen acousmatic pieces: the sixteen scores of Op. Intempore instrumented through synthesis in SuperCollider. A derived work, distinct from the original cycle.</span></p>
+  </header>
+  
+  
+  <dl class="datos"><dt><span data-lang="es">Tipo</span><span data-lang="en">Type</span></dt><dd><span data-lang="es">Ciclo acusmático</span><span data-lang="en">Acousmatic cycle</span></dd><dt><span data-lang="es">Instrumentación</span><span data-lang="en">Instrumentation</span></dt><dd><span data-lang="es">Síntesis estéreo en SuperCollider, sin intérpretes</span><span data-lang="en">Stereo synthesis in SuperCollider, no performers</span></dd><dt><span data-lang="es">Piezas</span><span data-lang="en">Pieces</span></dt><dd><span data-lang="es">Dieciséis</span><span data-lang="en">Sixteen</span></dd><dt><span data-lang="es">Duración</span><span data-lang="en">Duration</span></dt><dd><span data-lang="es">47 min 46 s</span><span data-lang="en">47 min 46 s</span></dd><dt><span data-lang="es">Formato</span><span data-lang="en">Format</span></dt><dd><span data-lang="es">WAV 48 kHz/24 bits · vídeo 1080p</span><span data-lang="en">WAV 48 kHz/24-bit · 1080p video</span></dd><dt><span data-lang="es">Licencia</span><span data-lang="en">License</span></dt><dd><span data-lang="es">CC BY-NC-ND 4.0</span><span data-lang="en">CC BY-NC-ND 4.0</span></dd><dt><span data-lang="es">Estado</span><span data-lang="en">Status</span></dt><dd><span data-lang="es">Concluido, en publicación</span><span data-lang="en">Completed, being released</span></dd></dl>
+  <div class="prosa" data-lang="es">
+    <p><em>Op. Intempore Electrificado</em> toma las dieciséis partituras del ciclo <a href="/obra/op-intempore.html">Op. Intempore</a> y las instrumenta con síntesis. No es una versión de aquel ciclo ni su reducción a sintetizador: es otra obra, derivada del mismo material simbólico, con su propio material sonoro. Aquel ciclo se interpreta con piano, ensamble y orquesta; este suena con ondas y ruido, sin intérpretes.</p>
+<h2>Cómo se hizo</h2>
+<p>Cada partitura en MusicXML se convirtió en una lista de eventos: instante de ataque, altura, duración y dinámica. Un motor escrito en SuperCollider asignó a cada evento una forma de onda —seno, sierra, pulso o triangular—, una familia de envolvente —percusiva, sostenida, hinchada o granular—, un paneo que se mueve mientras la nota suena y un envío variable a dos salas de reverberación cuyos parámetros también cambian en el tiempo. Una quinta parte de los eventos, dentro de cada pieza, lleva la envolvente invertida: el ataque crece en lugar de golpear.</p>
+<p>El resultado se grabó en tiempo real y se masterizó a −23 LUFS integrados, con filtros de 80 Hz a 18 kHz y fundidos de entrada y salida. Cada pieza tiene su forma de onda, su ruido, su tempo y su duración; ninguna es la repetición de la anterior.</p>
+<h2>Las dieciséis piezas</h2>
+<table>
+<thead>
+<tr>
+<th>N.º</th>
+<th>Pieza</th>
+<th>Onda</th>
+<th>Ruido</th>
+<th>Duración</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>I</td>
+<td>bagatelle</td>
+<td>seno</td>
+<td>blanco</td>
+<td>2:31</td>
+</tr>
+<tr>
+<td>II</td>
+<td>viaje a la luna</td>
+<td>sierra</td>
+<td>rosa</td>
+<td>3:28</td>
+</tr>
+<tr>
+<td>III</td>
+<td>aparecida</td>
+<td>pulso</td>
+<td>marrón</td>
+<td>2:44</td>
+</tr>
+<tr>
+<td>IV</td>
+<td>letargo</td>
+<td>triangular</td>
+<td>crepitante</td>
+<td>3:16</td>
+</tr>
+<tr>
+<td>V</td>
+<td>obrero</td>
+<td>seno</td>
+<td>rosa</td>
+<td>3:00</td>
+</tr>
+<tr>
+<td>VI</td>
+<td>tulipe</td>
+<td>sierra</td>
+<td>marrón</td>
+<td>2:33</td>
+</tr>
+<tr>
+<td>VII</td>
+<td>temporal</td>
+<td>pulso</td>
+<td>crepitante</td>
+<td>3:25</td>
+</tr>
+<tr>
+<td>VIII</td>
+<td>paramada del litoral</td>
+<td>triangular</td>
+<td>blanco</td>
+<td>2:51</td>
+</tr>
+<tr>
+<td>IX</td>
+<td>cardumen</td>
+<td>seno</td>
+<td>marrón</td>
+<td>2:37</td>
+</tr>
+<tr>
+<td>X</td>
+<td>danza</td>
+<td>sierra</td>
+<td>crepitante</td>
+<td>3:19</td>
+</tr>
+<tr>
+<td>XI</td>
+<td>escuadrones</td>
+<td>pulso</td>
+<td>blanco</td>
+<td>2:56</td>
+</tr>
+<tr>
+<td>XII</td>
+<td>incómoda</td>
+<td>triangular</td>
+<td>rosa</td>
+<td>3:30</td>
+</tr>
+<tr>
+<td>XIII</td>
+<td>lobos marinos</td>
+<td>seno</td>
+<td>crepitante</td>
+<td>2:39</td>
+</tr>
+<tr>
+<td>XIV</td>
+<td>partida</td>
+<td>sierra</td>
+<td>blanco</td>
+<td>3:07</td>
+</tr>
+<tr>
+<td>XV</td>
+<td>ronda</td>
+<td>pulso</td>
+<td>rosa</td>
+<td>2:34</td>
+</tr>
+<tr>
+<td>XVI</td>
+<td>impromptu</td>
+<td>triangular</td>
+<td>marrón</td>
+<td>3:17</td>
+</tr>
+</tbody>
+</table>
+<h2>Entrega</h2>
+<p>El ciclo se entrega como másteres WAV de 48 kHz y 24 bits, con copias de escucha en MP3 para teléfono, y con un vídeo por pieza en el que una banda de espectro calculada del propio audio se desplaza sobre fondo negro. Las partituras que sirvieron de origen siguen disponibles en la ficha de <a href="/obra/op-intempore.html">Op. Intempore</a>.</p>
+<h2>Licencia</h2>
+<p>La obra se distribuye bajo licencia <em>Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional</em> (CC BY-NC-ND 4.0): puede escucharse, copiarse y compartirse tal cual, citando la autoría, sin uso comercial y sin obras derivadas. El depósito con identificador permanente está en trámite.</p>
+  </div>
+  <div class="prosa" data-lang="en">
+    <p><em>Op. Intempore Electrificado</em> takes the sixteen scores of the <a href="/obra/op-intempore.html">Op. Intempore</a> cycle and instruments them through synthesis. It is not a version of that cycle, nor its reduction to a synthesiser: it is another work, derived from the same symbolic material, with a sound material of its own. That cycle is played by piano, ensemble and orchestra; this one sounds through waveforms and noise, with no performers.</p>
+<h2>How it was made</h2>
+<p>Each MusicXML score was turned into a list of events: attack time, pitch, duration and dynamics. An engine written in SuperCollider gave every event a waveform —sine, saw, pulse or triangle—, an envelope family —percussive, sustained, swelling or granular—, a pan position that moves while the note sounds, and a varying send to two reverberation rooms whose parameters also change over time. One fifth of the events, inside every piece, carry the inverted envelope: the attack grows instead of striking.</p>
+<p>The result was recorded in real time and mastered to −23 LUFS integrated, with 80 Hz to 18 kHz filters and fade-in and fade-out. Each piece has its own waveform, noise, tempo and duration; none repeats the previous one.</p>
+<h2>The sixteen pieces</h2>
+<p>The table lists the number, piece, waveform, noise type and duration of each of the sixteen movements.</p>
+<h2>Delivery</h2>
+<p>The cycle is delivered as 48 kHz, 24-bit WAV masters, with MP3 listening copies for phone, and with one video per piece in which a spectrogram band computed from the audio itself scrolls over a black background. The scores that served as the source remain available on the <a href="/obra/op-intempore.html">Op. Intempore</a> page.</p>
+<h2>Licence</h2>
+<p>The work is released under the <em>Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International</em> licence (CC BY-NC-ND 4.0): it may be listened to, copied and shared as it is, with attribution, without commercial use and without derivative works. The deposit with a persistent identifier is in progress.</p>
+  </div>
+  
+</article>
+</main>
+
+<footer class="pie">
+  <div class="pie-linea"></div>
+  <p><strong>Cadenza Inc.</strong> · The things as they are</p>
+  <p>Quito, Ecuador · <a href="mailto:alcivarlopezernesto@gmail.com">alcivarlopezernesto@gmail.com</a></p>
+  <nav class="redes" aria-label="Redes sociales"><a href="https://www.youtube.com/channel/UCVK-AyvqB9vo3XFfXeYHcDQ" target="_blank" rel="noopener me" aria-label="YouTube" title="YouTube"><svg class="ico-red" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#FF0000" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><span class="redes-pendiente" role="img" aria-label="Instagram" title="Instagram — perfil en preparación"><svg class="ico-red" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#E4405F" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></span><span class="redes-pendiente" role="img" aria-label="Facebook" title="Facebook — perfil en preparación"><svg class="ico-red" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#0866FF" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></span></nav>
+  <p class="pie-fino">© 2026 Cadenza Inc. <span data-lang="es">Todos los derechos reservados.</span><span data-lang="en">All rights reserved.</span></p>
+</footer>
+
+</body>
+</html>
