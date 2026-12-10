@@ -18,6 +18,9 @@ datos:
   - ["Formato|Format", "formato"]
   - ["Licencia|License", "licencia"]
   - ["Estado|Status", "estado"]
+enlaces:
+  - ["Escuchar las dieciséis piezas|Listen to the sixteen pieces", "https://www.youtube.com/playlist?list=PLSpgNrCQYBRY", "youtube"]
+  - ["Artículo, motor y mediciones (DOI)|Article, engine and measurements (DOI)", "https://doi.org/10.5281/zenodo.25015749"]
 titulo_en: "Op. Intempore Electrificado"
 sumilla_en: "A cycle of sixteen acousmatic pieces: the sixteen scores of Op. Intempore instrumented through synthesis in SuperCollider. A derived work, distinct from the original cycle."
 meta_en: "Acousmatic cycle · 2026"
@@ -65,7 +68,7 @@ El ciclo se entrega como másteres WAV de 48 kHz y 24 bits, con copias de escuch
 
 ## Licencia
 
-La obra se distribuye bajo licencia *Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional* (CC BY-NC-ND 4.0): puede escucharse, copiarse y compartirse tal cual, citando la autoría, sin uso comercial y sin obras derivadas. El depósito con identificador permanente está en trámite.
+La obra se distribuye bajo licencia *Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional* (CC BY-NC-ND 4.0): puede escucharse, copiarse y compartirse tal cual, citando la autoría, sin uso comercial y sin obras derivadas. El artículo con el método, el motor de síntesis comentado y las mediciones está depositado con identificador permanente: [10.5281/zenodo.25015749](https://doi.org/10.5281/zenodo.25015749).
 
 <!--:en-->
 
@@ -87,4 +90,4 @@ The cycle is delivered as 48 kHz, 24-bit WAV masters, with MP3 listening copies 
 
 ## Licence
 
-The work is released under the *Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International* licence (CC BY-NC-ND 4.0): it may be listened to, copied and shared as it is, with attribution, without commercial use and without derivative works. The deposit with a persistent identifier is in progress.
+The work is released under the *Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International* licence (CC BY-NC-ND 4.0): it may be listened to, copied and shared as it is, with attribution, without commercial use and without derivative works. The article with the method, the commented synthesis engine and the measurements is deposited under a persistent identifier: [10.5281/zenodo.25015749](https://doi.org/10.5281/zenodo.25015749).

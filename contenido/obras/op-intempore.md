@@ -17,7 +17,7 @@ datos:
 partituras: "Descarga libre en cada video"
 enlaces:
   - ["Escuchar la lista de reproducción|Listen to the playlist", "https://www.youtube.com/playlist?list=PLDyNCm_kv3TY", "youtube"]
-  - ["Versión electrificada, 16 piezas acusmáticas|Electrified version, 16 acousmatic pieces", "https://www.youtube.com/playlist?list=PLSpgNrCQYBRY", "youtube"]
+  - ["Op. Intempore Electrificado, obra derivada|Op. Intempore Electrificado, derived work", "/obra/op-intempore-electrificado.html", "play"]
 titulo_en: "Op. Intempore"
 sumilla_en: "A cycle of sixteen pieces, completed and published. Every video carries the free score download link in its description."
 meta_en: "Cycle · completed"
@@ -57,11 +57,9 @@ La partitura de cada pieza está disponible para descarga libre. El enlace direc
 
 Quien prefiera recorrer el ciclo completo puede abrir la lista de reproducción y descargar cada partitura desde el video correspondiente.
 
-## Versión electrificada
+## Obra derivada
 
-En 2026 el mismo ciclo se instrumentó con síntesis en vez de con instrumentos: las dieciséis partituras, sonorizadas en SuperCollider, dan dieciséis piezas acusmáticas que suman 47 minutos con 46 segundos. Cada una tiene su vídeo, y la única imagen de cada vídeo es el espectro de su propio audio. Las dieciséis están en la lista [Op. Intempore - Electrificado](https://www.youtube.com/playlist?list=PLSpgNrCQYBRY).
-
-El artículo con el método, el motor de síntesis comentado y las mediciones está depositado con DOI: [10.5281/zenodo.25015749](https://doi.org/10.5281/zenodo.25015749).
+En 2026 el mismo material simbólico se instrumentó con síntesis en lugar de con instrumentos: [Op. Intempore Electrificado](/obra/op-intempore-electrificado.html), dieciséis piezas acusmáticas que suman 47 minutos con 46 segundos. No es una versión de este ciclo: es otra obra, con su propio material sonoro, sin intérpretes.
 
 > El ciclo se cierra con estas dieciséis piezas. No hay entregas pendientes ni piezas por publicar.
 
@@ -94,10 +92,8 @@ The score of each piece is available for free download. The direct link is in th
 
 Anyone who prefers to go through the whole cycle can open the playlist and download each score from its video.
 
-## Electrified version
+## Derived work
 
-In 2026 the same cycle was instrumented with synthesis instead of instruments: the sixteen scores, sonorised in SuperCollider, become sixteen acousmatic pieces running 47 minutes 46 seconds in total. Each has its own video, and the only image in each video is the spectrum of its own audio. All sixteen are in the playlist [Op. Intempore - Electrificado](https://www.youtube.com/playlist?list=PLSpgNrCQYBRY).
-
-The article with the method, the commented synthesis engine and the measurements is deposited with a DOI: [10.5281/zenodo.25015749](https://doi.org/10.5281/zenodo.25015749).
+In 2026 the same symbolic material was instrumented through synthesis instead of instruments: [Op. Intempore Electrificado](/obra/op-intempore-electrificado.html), sixteen acousmatic pieces running 47 minutes 46 seconds in total. It is not a version of this cycle: it is another work, with a sound material of its own, and no performers.
 
 > The cycle closes with these sixteen pieces. There are no pending releases and no pieces left to publish.
