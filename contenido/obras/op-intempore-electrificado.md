@@ -1,5 +1,5 @@
 ---
-titulo: "Op. Intempore Electrificado"
+titulo: "Opus Intempore Electrificado"
 sumilla: "Ciclo de dieciséis piezas acusmáticas: las dieciséis partituras de Op. Intempore instrumentadas por síntesis en SuperCollider. Obra derivada, distinta del ciclo original."
 meta: "Ciclo acusmático · 2026"
 anio: 2026
@@ -21,7 +21,7 @@ datos:
 enlaces:
   - ["Escuchar las dieciséis piezas|Listen to the sixteen pieces", "https://www.youtube.com/playlist?list=PLSpgNrCQYBRY", "youtube"]
   - ["Artículo, motor y mediciones (DOI)|Article, engine and measurements (DOI)", "https://doi.org/10.5281/zenodo.25015749"]
-titulo_en: "Op. Intempore Electrificado"
+titulo_en: "Opus Intempore Electrificado"
 sumilla_en: "A cycle of sixteen acousmatic pieces: the sixteen scores of Op. Intempore instrumented through synthesis in SuperCollider. A derived work, distinct from the original cycle."
 meta_en: "Acousmatic cycle · 2026"
 estado_en: "Completed, being released"
@@ -33,7 +33,7 @@ instrumentacion_en: "Stereo synthesis in SuperCollider, no performers"
 duracion_en: "47 min 46 s"
 ---
 
-*Op. Intempore Electrificado* toma las dieciséis partituras del ciclo [Op. Intempore](/obra/op-intempore.html) y las instrumenta con síntesis. No es una versión de aquel ciclo ni su reducción a sintetizador: es otra obra, derivada del mismo material simbólico, con su propio material sonoro. Aquel ciclo se interpreta con piano, ensamble y orquesta; este suena con ondas y ruido, sin intérpretes.
+*Opus Intempore Electrificado* toma las dieciséis partituras del ciclo [Op. Intempore](/obra/op-intempore.html) y las instrumenta con síntesis. No es una versión de aquel ciclo ni su reducción a sintetizador: es otra obra, derivada del mismo material simbólico, con su propio material sonoro. Aquel ciclo se interpreta con piano, ensamble y orquesta; este suena con ondas y ruido, sin intérpretes.
 
 ## Cómo se hizo
 
@@ -66,13 +66,15 @@ El resultado se grabó en tiempo real y se masterizó a −23 LUFS integrados, c
 
 El ciclo se entrega como másteres WAV de 48 kHz y 24 bits, con copias de escucha en MP3 para teléfono, y con un vídeo por pieza en el que una banda de espectro calculada del propio audio se desplaza sobre fondo negro. Las partituras que sirvieron de origen siguen disponibles en la ficha de [Op. Intempore](/obra/op-intempore.html).
 
+El ciclo completo, en orden, se escucha en la lista [Opus Intempore Electrificado](https://www.youtube.com/playlist?list=PLSpgNrCQYBRY) del canal.
+
 ## Licencia
 
 La obra se distribuye bajo licencia *Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional* (CC BY-NC-ND 4.0): puede escucharse, copiarse y compartirse tal cual, citando la autoría, sin uso comercial y sin obras derivadas. El artículo con el método, el motor de síntesis comentado y las mediciones está depositado con identificador permanente: [10.5281/zenodo.25015749](https://doi.org/10.5281/zenodo.25015749).
 
 <!--:en-->
 
-*Op. Intempore Electrificado* takes the sixteen scores of the [Op. Intempore](/obra/op-intempore.html) cycle and instruments them through synthesis. It is not a version of that cycle, nor its reduction to a synthesiser: it is another work, derived from the same symbolic material, with a sound material of its own. That cycle is played by piano, ensemble and orchestra; this one sounds through waveforms and noise, with no performers.
+*Opus Intempore Electrificado* takes the sixteen scores of the [Op. Intempore](/obra/op-intempore.html) cycle and instruments them through synthesis. It is not a version of that cycle, nor its reduction to a synthesiser: it is another work, derived from the same symbolic material, with a sound material of its own. That cycle is played by piano, ensemble and orchestra; this one sounds through waveforms and noise, with no performers.
 
 ## How it was made
 
@@ -87,6 +89,8 @@ The table lists the number, piece, waveform, noise type and duration of each of 
 ## Delivery
 
 The cycle is delivered as 48 kHz, 24-bit WAV masters, with MP3 listening copies for phone, and with one video per piece in which a spectrogram band computed from the audio itself scrolls over a black background. The scores that served as the source remain available on the [Op. Intempore](/obra/op-intempore.html) page.
+
+The whole cycle, in order, can be heard in the [Opus Intempore Electrificado](https://www.youtube.com/playlist?list=PLSpgNrCQYBRY) playlist on the channel.
 
 ## Licence
 
